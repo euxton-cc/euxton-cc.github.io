@@ -4,7 +4,7 @@ sidebar_position: 4
 
 # About
 
-## Commitee members
+## Committee members
 
 - **Chair** Karl Winrow (chair@euxtoncanoeclub.co.uk)
 - **Secretary** and **Information Officer** Matthew Winder (secretary@euxtoncanoeclub.co.uk)
